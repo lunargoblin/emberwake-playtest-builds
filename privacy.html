@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emberwake Privacy Policy</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; background: #0b0812; color: #e7e2f2; font: 17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 22px 64px; }
+    h1 { color: #ffd75e; font-size: 2rem; line-height: 1.15; margin: 0 0 6px; }
+    h2 { color: #ffd75e; font-size: 1.2rem; margin: 32px 0 8px; }
+    a { color: #60d6ea; }
+    .meta { color: #a8a1bf; margin-bottom: 28px; }
+    ul { padding-left: 22px; }
+    code { background: #1c1730; padding: 1px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Emberwake Privacy Policy</h1>
+  <p class="meta">Effective date: December 23, 2026 · Applies to Emberwake for Android (package <code>emberwake.app</code>)</p>
+
+  <p>Emberwake is a single-player roguelike game made by spicedlatte. This policy explains what information the game handles and how. Emberwake has no user accounts, no advertising, no in-app purchases, and no third-party analytics or crash-reporting SDKs.</p>
+
+  <h2>Information stored on your device</h2>
+  <p>Your game profile, settings, achievements, run history, current suspended run, player display name, and recent run balance reports are saved locally on your device. Balance reports record gameplay measurements for tuning: mode, class, ascendant tier when applicable, seed, score, outcome, turns, kills, guardians, damage taken and healing done (by source, such as enemies, traps, burn, poison, potions or waystations), consumables and abilities used, waits, traps triggered, low/zero-Ember turns, and per-floor snapshots of turns, damage, healing, kills, HP, Ember, level and gold. Up to the 60 most recent reports are kept; older reports roll off. This local data is not uploaded except for the optional leaderboard information and opt-in balance sharing described below. You can remove all local data by clearing the app's storage or uninstalling the app. Export Run Data in Options also writes a JSON copy to the app's local files folder and copies it to the clipboard.</p>
+
+  <h2>Optional online leaderboards</h2>
+  <p>When you finish a Standard, Weekly Run, Daily Delve, Ascendant Trial, or Vow of Ash run with an internet connection, the game may submit a leaderboard entry to SilentWolf, a third-party game-backend service (silentwolf.com). The submitted information is:</p>
+  <ul>
+    <li>your player display name (auto-generated as <code>Delver-XXXX</code> unless you change it in game);</li>
+    <li>your run score and leaderboard name (all-time Standard board, this week's Weekly board, a date-specific Daily board, or an Ascendant tier board);</li>
+    <li>gameplay details: game version, mode, class, ascendant tier when applicable, depth reached, level, win/retire status, turns, kills, run seed, run date, and for Weekly Runs the week key;</li>
+    <li>a compact balance summary from the run: total damage taken and healing, damage and healing by source, item and ability use counts, waits, traps triggered, low/zero-Ember turns, and per-floor rows (depth, turns, damage, healing, kills, ending HP/max HP, ending Ember).</li>
+  </ul>
+  <p>This information is transmitted over HTTPS and used to display public rankings in the game and to understand gameplay balance in aggregate. As with any internet request, SilentWolf also receives standard technical information such as your IP address and request headers. Emberwake itself does not collect device identifiers, location, contacts, or files, and does not include third-party analytics or crash-reporting SDKs.</p>
+  <p>Leaderboard data is not sold, used for advertising, or shared for tracking. If you do not want a run added to a leaderboard, finish the run offline or skip online boards; the game remains fully playable offline.</p>
+
+  <h2>Optional balance data sharing</h2>
+  <p>Options includes a <strong>Share Balance Data</strong> toggle. It is off by default. When you turn it on and the developer has configured a balance-report upload endpoint, the game sends the full balance report for each newly finished or retired run to that endpoint over HTTPS. A report contains gameplay data only: game version, platform name (such as Android, iOS, Windows or Linux), mode, class, ascendant tier when applicable, seed, score, outcome, turns, kills, guardians, floors, per-floor snapshots, damage and healing by source, consumables and abilities used, waits, traps triggered, and low/zero-Ember turns. It does not include your display name, account, advertising ID, IP address (beyond what any HTTPS request carries), or hardware identifier. If no upload endpoint is configured, or the toggle is off, reports stay on your device. Turning the toggle off also cancels uploads that were queued but not yet confirmed sent. Reports are used only to tune game balance; they are not sold or used for advertising.</p>
+
+  <h2>Data retention and deletion</h2>
+  <p>Local data remains until you clear the app's storage or uninstall the app; local balance reports roll off after 60 runs. Leaderboard entries remain visible while the online boards are operating. Uploaded balance reports are kept only as long as needed for balance analysis. To request deletion of a leaderboard entry, email the contact address below with the display name, board (Daily date, Weekly week, Ascendant tier, or All-time), and approximate date of the run. For an uploaded balance report, include the approximate run date and game version. Do not include your real name in the display name, because leaderboard names and scores are public.</p>
+
+  <h2>Children's privacy</h2>
+  <p>Emberwake is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has submitted personal information through a leaderboard name, contact us and we will remove it.</p>
+
+  <h2>Third-party services</h2>
+  <p>Online leaderboards are hosted by SilentWolf: <a href="https://silentwolf.com">silentwolf.com</a>. Google Play services may process standard app install and crash information under Google's own privacy policy. If a balance-report upload endpoint is configured, opted-in reports are sent to the developer-configured endpoint. Emberwake does not include third-party advertising, analytics, or crash-reporting SDKs.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the revised version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Privacy questions and deletion requests: <a href="mailto:lunargoblin@gmail.com">lunargoblin@gmail.com</a></p>
+</main>
+</body>
+</html>
